@@ -98,10 +98,11 @@ public class DateExercises {
      * @return the parsed LocalDate
      */
     public static LocalDate parseDate(String dateString) {
-        // TODO: 7 - Create a DateTimeFormatter with the pattern "dd-MM-yyyy".
+        // DONE: 7 - Create a DateTimeFormatter with the pattern "dd-MM-yyyy".
         //  Use LocalDate.parse(dateString, formatter) to parse the string.
         //  Return the resulting LocalDate.
-        return null;
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd-MM-yyyy");
+        return LocalDate.parse(dateString, formatter);
     }
 
     public static void main(String[] args) {
