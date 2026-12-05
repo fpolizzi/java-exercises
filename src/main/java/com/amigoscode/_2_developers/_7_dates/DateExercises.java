@@ -67,9 +67,11 @@ public class DateExercises {
      * @return "before" if date1 is before date2, "after" if after, "equal" if same
      */
     public static String compareDates(LocalDate date1, LocalDate date2) {
-        // TODO: 5 - Use isBefore() and isAfter() methods on date1 to compare with date2.
+        // DONE: 5 - Use isBefore() and isAfter() methods on date1 to compare with date2.
         //  Return "before", "after", or "equal".
-        return null;
+        if (date1.isBefore(date2)) return "before";
+        if (date1.isAfter(date2)) return "after";
+        return "equal";
     }
 
     /**
