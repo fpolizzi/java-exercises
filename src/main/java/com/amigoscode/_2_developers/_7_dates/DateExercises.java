@@ -39,8 +39,8 @@ public class DateExercises {
      * @return the current date and time as a LocalDateTime
      */
     public static LocalDateTime getCurrentDateTime() {
-        // TODO: 3 - Use LocalDateTime.now() to get and return the current date and time.
-        return null;
+        // DONE: 3 - Use LocalDateTime.now() to get and return the current date and time.
+        return LocalDateTime.now();
     }
 
     /**
