@@ -29,8 +29,8 @@ public class DateExercises {
      * @return the date July 4, 1776
      */
     public static LocalDate getIndependenceDay() {
-        // TODO: 2 - Use LocalDate.of(year, month, day) to create and return July 4, 1776.
-        return null;
+        // DONE: 2 - Use LocalDate.of(year, month, day) to create and return July 4, 1776.
+        return LocalDate.of(1776, 7, 4);
     }
 
     /**
