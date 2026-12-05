@@ -19,8 +19,8 @@ public class DateExercises {
      * @return today's date as a LocalDate
      */
     public static LocalDate getToday() {
-        // TODO: 1 - Use LocalDate.now() to get and return today's date.
-        return null;
+        // DONE: 1 - Use LocalDate.now() to get and return today's date.
+        return LocalDate.now();
     }
 
     /**
