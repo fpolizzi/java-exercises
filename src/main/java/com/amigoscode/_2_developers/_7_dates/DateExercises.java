@@ -83,10 +83,11 @@ public class DateExercises {
      * @return the formatted date as a String
      */
     public static String formatDate(LocalDate date, String pattern) {
-        // TODO: 6 - Create a DateTimeFormatter using DateTimeFormatter.ofPattern(pattern).
+        // DONE: 6 - Create a DateTimeFormatter using DateTimeFormatter.ofPattern(pattern).
         //  Use date.format(formatter) to format the date.
         //  Return the formatted string.
-        return null;
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern(pattern);
+        return date.format(formatter);
     }
 
     /**
