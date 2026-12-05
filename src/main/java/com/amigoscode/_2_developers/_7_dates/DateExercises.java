@@ -53,10 +53,10 @@ public class DateExercises {
      * @return the new date after adding the specified amounts
      */
     public static LocalDate addToDate(LocalDate date, int days, int months, int years) {
-        // TODO: 4 - Use plusDays(), plusMonths(), and plusYears() on the date.
+        // DONE: 4 - Use plusDays(), plusMonths(), and plusYears() on the date.
         //  Remember: LocalDate is immutable, so each method returns a NEW LocalDate.
         //  Chain the calls or apply them sequentially.
-        return null;
+        return date.plusDays(days).plusMonths(months).plusYears(years);
     }
 
     /**
