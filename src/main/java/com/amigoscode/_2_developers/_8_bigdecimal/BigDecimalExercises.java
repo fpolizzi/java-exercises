@@ -34,9 +34,9 @@ public class BigDecimalExercises {
      * @return the sum
      */
     public static BigDecimal addValues(BigDecimal a, BigDecimal b) {
-        // TODO: 2 - Use the add() method to add a and b. Return the result.
+        // DONE: 2 - Use the add() method to add a and b. Return the result.
         //  Remember: BigDecimal is immutable, so add() returns a NEW BigDecimal.
-        return null;
+        return a.add(b);
     }
 
     /**
