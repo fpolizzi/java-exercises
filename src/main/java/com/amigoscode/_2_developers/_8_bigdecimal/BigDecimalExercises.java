@@ -22,7 +22,7 @@ public class BigDecimalExercises {
     public static BigDecimal createFromString(String value) {
         // DONE: 1 - Create and return a BigDecimal using new BigDecimal(value).
         //  The String constructor preserves the exact decimal value.
-        //  NEVER use new BigDecimal(0.1) — see TODO 6 for why.
+        //  NEVER use new BigDecimal(0.1) — see DONE 6 for why.
         return new BigDecimal(value);
     }
 
@@ -88,13 +88,17 @@ public class BigDecimalExercises {
      * Prints the difference between BigDecimal created from double vs String.
      */
     public static void demonstrateDoubleProblem() {
-        // TODO: 6 - Create two BigDecimals for the value 0.1:
+        // DONE: 6 - Create two BigDecimals for the value 0.1:
         //  BigDecimal fromDouble = new BigDecimal(0.1);
         //  BigDecimal fromString = new BigDecimal("0.1");
         //  Print both values. Notice that fromDouble is NOT exactly 0.1!
         //  It will show something like 0.1000000000000000055511151231257827021181583404541015625
         //  Print a message explaining why the String constructor should be preferred.
-
+        BigDecimal fromDouble = new BigDecimal(0.1);
+        BigDecimal fromString = new BigDecimal("0.1");
+        System.out.println("From double: " + fromDouble);
+        System.out.println("From string: " + fromString);
+        System.out.println("Always use the String constructor to avoid floating-point precision issues.");
     }
 
     public static void main(String[] args) {
