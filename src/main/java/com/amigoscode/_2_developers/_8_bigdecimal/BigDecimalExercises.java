@@ -60,10 +60,10 @@ public class BigDecimalExercises {
      * @return the quotient rounded to the specified scale
      */
     public static BigDecimal divideValues(BigDecimal a, BigDecimal b, int scale) {
-        // TODO: 4 - Use a.divide(b, scale, RoundingMode.HALF_UP) to divide.
+        // DONE: 4 - Use a.divide(b, scale, RoundingMode.HALF_UP) to divide.
         //  You MUST specify a rounding mode for division, otherwise you may get
         //  an ArithmeticException for non-terminating decimals (like 1/3).
-        return null;
+        return a.divide(b, scale, RoundingMode.HALF_UP);
     }
 
     /**
