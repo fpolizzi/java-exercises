@@ -47,8 +47,8 @@ public class BigDecimalExercises {
      * @return the product
      */
     public static BigDecimal multiplyValues(BigDecimal a, BigDecimal b) {
-        // TODO: 3 - Use the multiply() method to multiply a and b. Return the result.
-        return null;
+        // DONE: 3 - Use the multiply() method to multiply a and b. Return the result.
+        return a.multiply(b);
     }
 
     /**
