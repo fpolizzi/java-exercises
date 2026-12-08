@@ -20,10 +20,10 @@ public class BigDecimalExercises {
      * @return a BigDecimal representing the value
      */
     public static BigDecimal createFromString(String value) {
-        // TODO: 1 - Create and return a BigDecimal using new BigDecimal(value).
+        // DONE: 1 - Create and return a BigDecimal using new BigDecimal(value).
         //  The String constructor preserves the exact decimal value.
         //  NEVER use new BigDecimal(0.1) — see TODO 6 for why.
-        return null;
+        return new BigDecimal(value);
     }
 
     /**
