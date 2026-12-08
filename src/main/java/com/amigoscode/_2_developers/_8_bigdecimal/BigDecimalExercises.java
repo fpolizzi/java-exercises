@@ -77,10 +77,10 @@ public class BigDecimalExercises {
      * @return -1 if a < b, 0 if equal, 1 if a > b
      */
     public static int compareValues(BigDecimal a, BigDecimal b) {
-        // TODO: 5 - Use a.compareTo(b) to compare the two values.
+        // DONE: 5 - Use a.compareTo(b) to compare the two values.
         //  Return the result (which will be -1, 0, or 1).
         //  Do NOT use equals() for numeric comparison!
-        return 0;
+        return a.compareTo(b);
     }
 
     /**
