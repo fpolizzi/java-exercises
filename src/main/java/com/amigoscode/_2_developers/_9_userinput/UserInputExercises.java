@@ -100,14 +100,41 @@ public class UserInputExercises {
      * @param scanner the Scanner to read from
      */
     public static void registrationForm(Scanner scanner) {
-        // TODO: 6 - Build a registration form:
+        // DONE: 6 - Build a registration form:
         //  1. Ask for name (any non-empty string is valid). Keep asking if empty.
         //  2. Ask for age. Keep asking until isValidAge() returns true.
         //     Handle InputMismatchException if they enter a non-number.
         //  3. Ask for email. Keep asking until isValidEmail() returns true.
         //  4. Print a summary: "Registration complete!"
         //     "Name: ...", "Age: ...", "Email: ..."
+        String name = "";
+        while (name.isEmpty()) {
+            System.out.print("Enter name: ");
+            name = scanner.nextLine().trim();
+        }
 
+        int age = -1;
+        while (!isValidAge(age)) {
+            System.out.print("Enter age: ");
+            try {
+                age = scanner.nextInt();
+                scanner.nextLine();
+            } catch (InputMismatchException e) {
+                System.out.println("Invalid input!");
+                scanner.nextLine();
+            }
+        }
+
+        String email = "";
+        while (!isValidEmail(email)) {
+            System.out.print("Enter email: ");
+            email = scanner.nextLine().trim();
+        }
+
+        System.out.println("Registration complete!");
+        System.out.println("Name: " + name);
+        System.out.println("Age: " + age);
+        System.out.println("Email: " + email);
     }
 
     public static void main(String[] args) {
