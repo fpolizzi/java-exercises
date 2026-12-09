@@ -58,12 +58,17 @@ public class UserInputExercises {
      * @param scanner the Scanner to read from
      */
     public static void readUntilQuit(Scanner scanner) {
-        // TODO: 3 - Use a while loop to keep reading input.
+        // DONE: 3 - Use a while loop to keep reading input.
         //  Prompt with "Enter text (or 'quit' to stop): ".
         //  Read a line with scanner.nextLine().
         //  If the line equals "quit" (case-insensitive), break out of the loop.
         //  Otherwise, print "You entered: " followed by the input.
-
+        while (true) {
+            System.out.print("Enter text (or 'quit' to stop): ");
+            String line = scanner.nextLine();
+            if (line.equalsIgnoreCase("quit")) break;
+            System.out.println("You entered: " + line);
+        }
     }
 
     /**
