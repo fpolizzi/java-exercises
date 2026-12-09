@@ -89,8 +89,8 @@ public class UserInputExercises {
      * @return true if valid (contains @), false otherwise
      */
     public static boolean isValidEmail(String email) {
-        // TODO: 5 - Return true if email is not null and contains "@", false otherwise.
-        return false;
+        // DONE: 5 - Return true if email is not null and contains "@", false otherwise.
+        return email != null && email.contains("@");
     }
 
     /**
