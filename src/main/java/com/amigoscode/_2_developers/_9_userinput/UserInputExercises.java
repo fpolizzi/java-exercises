@@ -78,8 +78,8 @@ public class UserInputExercises {
      * @return true if valid, false otherwise
      */
     public static boolean isValidAge(int age) {
-        // TODO: 4 - Return true if age is between 0 and 150 (inclusive), false otherwise.
-        return false;
+        // DONE: 4 - Return true if age is between 0 and 150 (inclusive), false otherwise.
+        return age >= 0 && age <= 150;
     }
 
     /**
