@@ -33,13 +33,22 @@ public class UserInputExercises {
      * @return the integer entered, or -1 if input was invalid
      */
     public static int readIntSafely(Scanner scanner) {
-        // TODO: 2 - Prompt the user with "Enter a number: ".
+        // DONE: 2 - Prompt the user with "Enter a number: ".
         //  Use a try-catch block:
         //    try to read an int with scanner.nextInt()
         //    catch InputMismatchException, print "Invalid input!", and return -1.
         //  Don't forget to consume the leftover newline with scanner.nextLine()
         //  after reading the int (both in success and failure cases).
-        return 0;
+        System.out.print("Enter a number: ");
+        try {
+            int num = scanner.nextInt();
+            scanner.nextLine();
+            return num;
+        } catch (InputMismatchException e) {
+            System.out.println("Invalid input!");
+            scanner.nextLine();
+            return -1;
+        }
     }
 
     /**
