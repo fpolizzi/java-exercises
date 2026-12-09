@@ -18,9 +18,10 @@ public class UserInputExercises {
      * @return the line entered by the user
      */
     public static String readString(Scanner scanner) {
-        // TODO: 1 - Prompt the user with "Enter your name: " (use System.out.print).
+        // DONE: 1 - Prompt the user with "Enter your name: " (use System.out.print).
         //  Read a full line using scanner.nextLine() and return it.
-        return null;
+        System.out.print("Enter your name: ");
+        return scanner.nextLine();
     }
 
     /**
