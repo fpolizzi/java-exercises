@@ -108,7 +108,7 @@ public class CustomException {
         }
 
         System.out.println("\n=== Exception Chaining ===");
-        // TODO: 6 - Demonstrate exception chaining:
+        // DONE: 6 - Demonstrate exception chaining:
         //  In a try block, parse an invalid string like "abc" with Integer.parseInt().
         //  In the catch block for NumberFormatException, create a new InvalidAgeException
         //  with the original exception as the cause (using the two-arg constructor
@@ -116,6 +116,15 @@ public class CustomException {
         //  In an outer try-catch, catch the InvalidAgeException and print:
         //  - The exception message
         //  - The cause (using getCause())
-
+        try {
+            try {
+                Integer.parseInt("abc");
+            } catch (NumberFormatException e) {
+                throw new InvalidAgeException("Failed to parse age", e);
+            }
+        } catch (InvalidAgeException e) {
+            System.out.println("Exception message: " + e.getMessage());
+            System.out.println("Cause: " + e.getCause());
+        }
     }
 }
