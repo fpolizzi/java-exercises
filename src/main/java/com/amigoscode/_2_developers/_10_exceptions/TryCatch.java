@@ -1,5 +1,7 @@
 package com.amigoscode._2_developers._10_exceptions;
 
+import java.util.Scanner;
+
 /**
  * Try-Catch Exercises
  * <p>
@@ -106,13 +108,17 @@ public class TryCatch {
      * @return the integer read from the input, or -1 on error
      */
     public static int tryWithResourcesDemo(String input) {
-        // TODO: 5 - Use try-with-resources to create a Scanner from the input string:
+        // DONE: 5 - Use try-with-resources to create a Scanner from the input string:
         //  try (Scanner scanner = new Scanner(input)) {
         //      return scanner.nextInt();
         //  }
         //  catch any exception and return -1.
         //  The Scanner will be automatically closed after the try block.
-        return 0;
+        try (Scanner scanner = new Scanner(input)) {
+            return scanner.nextInt();
+        } catch (Exception e) {
+            return -1;
+        }
     }
 
     /**
