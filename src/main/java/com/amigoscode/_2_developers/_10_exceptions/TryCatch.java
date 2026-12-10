@@ -19,11 +19,16 @@ public class TryCatch {
      * @return the element at index, or -1 if out of bounds
      */
     public static int safeArrayAccess(int[] arr, int index) {
-        // TODO: 1 - Wrap the array access in a try-catch block.
+        // DONE: 1 - Wrap the array access in a try-catch block.
         //  try to return arr[index].
         //  catch ArrayIndexOutOfBoundsException, print "Index out of bounds: " + index,
         //  and return -1.
-        return 0;
+        try {
+            return arr[index];
+        } catch (ArrayIndexOutOfBoundsException e) {
+            System.out.println("Index out of bounds: " + index);
+            return -1;
+        }
     }
 
     /**
