@@ -146,11 +146,12 @@ public class TryCatch {
      * @throws IllegalArgumentException if the number is negative
      */
     public static int processValue(String value) {
-        // TODO: 7 - Parse the value to an int using Integer.parseInt(value).
+        // DONE: 7 - Parse the value to an int using Integer.parseInt(value).
         //  Then call validateAge() with the parsed int.
         //  Do NOT catch any exceptions here — let them propagate to the caller.
         //  This demonstrates that exceptions travel up the call stack.
-        return 0;
+        int parsed = Integer.parseInt(value);
+        return validateAge(parsed);
     }
 
     public static void main(String[] args) {
