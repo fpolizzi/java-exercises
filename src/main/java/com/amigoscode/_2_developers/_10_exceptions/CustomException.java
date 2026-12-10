@@ -85,13 +85,27 @@ public class CustomException {
 
     public static void main(String[] args) {
         System.out.println("=== Custom Checked Exception (InsufficientFundsException) ===");
-        // TODO: 5 - Create a BankAccount with balance 100.
+        // DONE: 5 - Create a BankAccount with balance 100.
         //  Try to withdraw 50 (should succeed, print remaining balance).
         //  Try to withdraw 75 (should throw InsufficientFundsException).
         //  Catch the exception and print its message and the shortage amount.
         //  Also try validateAge with valid (25) and invalid (-5) values,
         //  catching InvalidAgeException.
+        BankAccount account = new BankAccount(100);
+        try {
+            account.withdraw(50);
+            System.out.println("Balance after withdrawing 50: " + account.getBalance());
+            account.withdraw(75);
+        } catch (InsufficientFundsException e) {
+            System.out.println("Caught: " + e.getMessage() + ", shortage: " + e.getAmount());
+        }
 
+        try {
+            validateAge(25);
+            validateAge(-5);
+        } catch (InvalidAgeException e) {
+            System.out.println("Caught: " + e.getMessage());
+        }
 
         System.out.println("\n=== Exception Chaining ===");
         // TODO: 6 - Demonstrate exception chaining:
