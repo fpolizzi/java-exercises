@@ -56,13 +56,23 @@ public class TryCatch {
      * @return the result of a/b, or 0 if b is zero
      */
     public static int divideWithFinally(int a, int b) {
-        // TODO: 3 - Use try-catch-finally:
+        // DONE: 3 - Use try-catch-finally:
         //  try: return a / b
         //  catch ArithmeticException: print "Cannot divide by zero!", set result to 0
         //  finally: print "Division operation completed."
         //  Return the result. (You'll need a local variable since return in try
         //  executes after finally.)
-        return 0;
+        int result = 0;
+
+        try {
+            result = a / b;
+        } catch (ArithmeticException e) {
+            System.out.println("Cannot divide by zero!");
+            result = 0;
+        } finally {
+            System.out.println("Division operation completed.");
+        }
+        return result;
     }
 
     /**
