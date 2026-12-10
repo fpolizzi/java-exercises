@@ -8,7 +8,7 @@ package com.amigoscode._2_developers._10_exceptions;
  */
 public class CustomException {
 
-    // TODO: 1 - Create a custom CHECKED exception class called InsufficientFundsException.
+    // DONE: 1 - Create a custom CHECKED exception class called InsufficientFundsException.
     //  It should:
     //  - Extend Exception (making it a checked exception)
     //  - Have a private final double 'amount' field (the amount that was short)
@@ -16,7 +16,18 @@ public class CustomException {
     //    calls super(message), and stores the amount
     //  - Have a getter: double getAmount()
     //  Define it as a static inner class here, or as a separate class in this package.
+    static class InsufficientFundsException extends Exception {
+        private final double amount;
 
+        public InsufficientFundsException(String message, double amount) {
+            super(message);
+            this.amount = amount;
+        }
+
+        public double getAmount() {
+            return amount;
+        }
+    }
 
     // TODO: 2 - Create a custom UNCHECKED exception class called InvalidAgeException.
     //  It should:
