@@ -46,7 +46,7 @@ public class CustomException {
         }
     }
 
-    // TODO: 3 - Create a static inner class BankAccount with:
+    // DONE: 3 - Create a static inner class BankAccount with:
     //  - A private double 'balance' field
     //  - A constructor that takes an initial balance
     //  - A method: void withdraw(double amount) throws InsufficientFundsException
@@ -54,7 +54,24 @@ public class CustomException {
     //    message and the shortfall amount (amount - balance).
     //    Otherwise, subtract amount from balance.
     //  - A method: double getBalance()
+    static class BankAccount {
+        private double balance;
 
+        public BankAccount(double balance) {
+            this.balance = balance;
+        }
+
+        public void withdraw(double amount) throws InsufficientFundsException {
+            if (amount > balance) {
+                throw new InsufficientFundsException("Insufficient funds. Short by " + (amount - balance), amount - balance);
+            }
+            balance -= amount;
+        }
+
+        public double getBalance() {
+            return balance;
+        }
+    }
 
     // TODO: 4 - Create a static method: void validateAge(int age)
     //  If age < 0 or age > 150, throw a new InvalidAgeException with an appropriate message.
