@@ -84,13 +84,18 @@ public class TryCatch {
      * @return the parsed integer, or -1 on any error
      */
     public static int multiCatchDemo(String[] data, int index) {
-        // TODO: 4 - Use a try block that:
+        // DONE: 4 - Use a try block that:
         //  1. Accesses data[index]
         //  2. Parses the result with Integer.parseInt()
         //  Catch both ArrayIndexOutOfBoundsException and NumberFormatException
         //  in a single catch block using: catch (ExType1 | ExType2 e)
         //  Print "Error: " + e.getMessage() and return -1.
-        return 0;
+        try {
+            return Integer.parseInt(data[index]);
+        } catch (ArrayIndexOutOfBoundsException | NumberFormatException e) {
+            System.out.println("Error: " + e.getMessage());
+            return -1;
+        }
     }
 
     /**
