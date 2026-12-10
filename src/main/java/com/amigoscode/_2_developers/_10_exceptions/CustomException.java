@@ -29,14 +29,22 @@ public class CustomException {
         }
     }
 
-    // TODO: 2 - Create a custom UNCHECKED exception class called InvalidAgeException.
+    // DONE: 2 - Create a custom UNCHECKED exception class called InvalidAgeException.
     //  It should:
     //  - Extend RuntimeException (making it an unchecked exception)
     //  - Have a constructor that takes a String message and calls super(message)
     //  - Have a constructor that takes a String message and a Throwable cause,
     //    and calls super(message, cause)
     //  Define it as a static inner class here.
+    static class InvalidAgeException extends RuntimeException {
+        public InvalidAgeException(String message) {
+            super(message);
+        }
 
+        public InvalidAgeException(String message, Throwable cause) {
+            super(message, cause);
+        }
+    }
 
     // TODO: 3 - Create a static inner class BankAccount with:
     //  - A private double 'balance' field
