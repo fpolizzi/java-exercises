@@ -1,10 +1,8 @@
 package com.amigoscode._2_developers._10_exceptions;
 
-import java.util.Scanner;
-
 /**
  * Try-Catch Exercises
- *
+ * <p>
  * Practice exception handling: try-catch, finally, multi-catch, try-with-resources,
  * throwing exceptions, and exception propagation.
  */
@@ -39,9 +37,14 @@ public class TryCatch {
      * @return the parsed integer, or 0 if invalid
      */
     public static int safeParseInt(String text) {
-        // TODO: 2 - Wrap Integer.parseInt(text) in a try-catch block.
+        // DONE: 2 - Wrap Integer.parseInt(text) in a try-catch block.
         //  catch NumberFormatException, print "Cannot parse: " + text, and return 0.
-        return 0;
+        try {
+            return Integer.parseInt(text);
+        } catch (NumberFormatException e) {
+            System.out.println("Cannot parse: " + text);
+            return 0;
+        }
     }
 
     /**
@@ -117,7 +120,7 @@ public class TryCatch {
      *
      * @param value a string that should contain a positive number
      * @return the validated positive number
-     * @throws NumberFormatException     if value is not a number
+     * @throws NumberFormatException    if value is not a number
      * @throws IllegalArgumentException if the number is negative
      */
     public static int processValue(String value) {
