@@ -73,10 +73,15 @@ public class CustomException {
         }
     }
 
-    // TODO: 4 - Create a static method: void validateAge(int age)
+    // DONE: 4 - Create a static method: void validateAge(int age)
     //  If age < 0 or age > 150, throw a new InvalidAgeException with an appropriate message.
     //  Otherwise, print "Age " + age + " is valid."
-
+    public static void validateAge(int age) {
+        if (age < 0 || age > 150) {
+            throw new InvalidAgeException("Invalid age: " + age);
+        }
+        System.out.println("Age " + age + " is valid.");
+    }
 
     public static void main(String[] args) {
         System.out.println("=== Custom Checked Exception (InsufficientFundsException) ===");
