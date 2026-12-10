@@ -129,9 +129,10 @@ public class TryCatch {
      * @throws IllegalArgumentException if age is negative
      */
     public static int validateAge(int age) {
-        // TODO: 6 - If age < 0, throw a new IllegalArgumentException
+        // DONE: 6 - If age < 0, throw a new IllegalArgumentException
         //  with the message "Age cannot be negative: " + age.
         //  Otherwise, return age.
+        if (age < 0) throw new IllegalArgumentException("Age cannot be negative: " + age);
         return age;
     }
 
