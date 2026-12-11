@@ -38,10 +38,10 @@ public class FileWriting {
      * @throws IOException if writing fails
      */
     public static void appendToFile(String filePath, String text) throws IOException {
-        // TODO: 2 - Use Files.writeString with StandardOpenOption.APPEND to append text.
+        // DONE: 2 - Use Files.writeString with StandardOpenOption.APPEND to append text.
         //  Add a newline ("\n") before the text so it appears on a new line.
         //  Example: Files.writeString(Path.of(filePath), "\n" + text, StandardOpenOption.APPEND);
-
+        Files.writeString(Path.of(filePath), "\n" + text, StandardOpenOption.APPEND);
     }
 
     /**
