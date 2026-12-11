@@ -28,9 +28,9 @@ public class FileReading {
      * @throws IOException if the file cannot be read
      */
     public static List<String> readAllLines(String filePath) throws IOException {
-        // TODO: 1 - Use Files.readAllLines(Path.of(filePath)) to read all lines.
+        // DONE: 1 - Use Files.readAllLines(Path.of(filePath)) to read all lines.
         //  Return the resulting List<String>.
-        return null;
+        return Files.readAllLines(Path.of(filePath));
     }
 
     /**
