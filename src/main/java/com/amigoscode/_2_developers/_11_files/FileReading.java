@@ -62,10 +62,10 @@ public class FileReading {
      * @throws IOException if the file cannot be read
      */
     public static long countLines(String filePath) throws IOException {
-        // TODO: 3 - Read the file line by line and count the lines.
+        // DONE: 3 - Read the file line by line and count the lines.
         //  You can use Files.readAllLines() and call .size(),
         //  or use Files.lines() with .count() for a stream-based approach.
-        return 0;
+        return Files.readAllLines(Path.of(filePath)).size();
     }
 
     /**
