@@ -90,12 +90,13 @@ public class FileWriting {
      * @throws IOException if reading or writing fails
      */
     public static void copyFile(String sourcePath, String destinationPath) throws IOException {
-        // TODO: 5 - Read the content from sourcePath and write it to destinationPath.
+        // DONE: 5 - Read the content from sourcePath and write it to destinationPath.
         //  You can use Files.readString() + Files.writeString(),
         //  or Files.copy(Path.of(sourcePath), Path.of(destinationPath)) for a direct copy.
         //  Note: Files.copy will throw if destination already exists unless you add
         //  StandardCopyOption.REPLACE_EXISTING.
-
+        String content = Files.readString(Path.of(sourcePath));
+        Files.writeString(Path.of(destinationPath), content);
     }
 
     /**
