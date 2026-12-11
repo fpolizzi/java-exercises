@@ -65,7 +65,7 @@ public class FileWriting {
      * @throws IOException if writing fails
      */
     public static void writeWithBufferedWriter(String filePath) throws IOException {
-        // TODO: 4 - Use try-with-resources to create a BufferedWriter:
+        // DONE: 4 - Use try-with-resources to create a BufferedWriter:
         //  try (BufferedWriter writer = new BufferedWriter(new FileWriter(filePath))) {
         //      writer.write("Line 1");
         //      writer.newLine();
@@ -73,7 +73,13 @@ public class FileWriting {
         //      writer.newLine();
         //      writer.write("Line 3");
         //  }
-
+        try (BufferedWriter writer = new BufferedWriter(new FileWriter(filePath))) {
+            writer.write("Line 1");
+            writer.newLine();
+            writer.write("Line 2");
+            writer.newLine();
+            writer.write("Line 3");
+        }
     }
 
     /**
