@@ -106,11 +106,17 @@ public class FileReading {
      * @return an error message, or file contents if file actually exists
      */
     public static String handleMissingFile(String filePath) {
-        // TODO: 6 - Try to read the file using Files.readString().
+        // DONE: 6 - Try to read the file using Files.readString().
         //  Catch FileNotFoundException (or NoSuchFileException) and return
         //  "File not found: " + filePath.
         //  Catch IOException and return "Error reading file: " + e.getMessage().
-        return null;
+        try {
+            return Files.readString(Path.of(filePath));
+        } catch (java.nio.file.NoSuchFileException e) {
+            return "File not found: " + filePath;
+        } catch (IOException e) {
+            return "Error reading file: " + e.getMessage();
+        }
     }
 
     public static void main(String[] args) throws IOException {
