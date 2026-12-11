@@ -77,11 +77,13 @@ public class FileReading {
      * @throws IOException if the file cannot be read
      */
     public static List<String> searchWord(String filePath, String word) throws IOException {
-        // TODO: 4 - Read all lines from the file.
+        // DONE: 4 - Read all lines from the file.
         //  Filter the lines to only include those that contain the given word.
         //  Hint: use a for loop and an ArrayList to collect matching lines,
         //  or use Files.readAllLines().stream().filter(...).toList()
-        return null;
+        return Files.readAllLines(Path.of(filePath)).stream()
+                .filter(line -> line.contains(word))
+                .toList();
     }
 
     /**
