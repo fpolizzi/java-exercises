@@ -25,9 +25,9 @@ public class FileWriting {
      * @throws IOException if writing fails
      */
     public static void writeString(String filePath, String content) throws IOException {
-        // TODO: 1 - Use Files.writeString(Path.of(filePath), content) to write the content.
+        // DONE: 1 - Use Files.writeString(Path.of(filePath), content) to write the content.
         //  This creates the file if it doesn't exist, or overwrites it if it does.
-
+        Files.writeString(Path.of(filePath), content);
     }
 
     /**
