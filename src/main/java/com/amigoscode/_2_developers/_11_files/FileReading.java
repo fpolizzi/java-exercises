@@ -94,9 +94,9 @@ public class FileReading {
      * @throws IOException if the file cannot be read
      */
     public static String readFileAsString(String filePath) throws IOException {
-        // TODO: 5 - Use Files.readString(Path.of(filePath)) to read the entire file
+        // DONE: 5 - Use Files.readString(Path.of(filePath)) to read the entire file
         //  as a single String. Return it.
-        return null;
+        return Files.readString(Path.of(filePath));
     }
 
     /**
