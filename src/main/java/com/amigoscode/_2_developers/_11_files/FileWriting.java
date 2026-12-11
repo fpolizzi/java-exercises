@@ -108,12 +108,17 @@ public class FileWriting {
      * @throws IOException if writing fails
      */
     public static void writeCsv(String filePath, String[] headers, String[][] rows) throws IOException {
-        // TODO: 6 - Write a CSV file:
+        // DONE: 6 - Write a CSV file:
         //  First, write the headers joined by commas, followed by a newline.
         //  Then, for each row, write the values joined by commas, followed by a newline.
         //  Use StringBuilder or String.join(",", array) to build each line.
         //  Write the complete result using Files.writeString().
-
+        StringBuilder sb = new StringBuilder();
+        sb.append(String.join(",", headers)).append("\n");
+        for (String[] row : rows) {
+            sb.append(String.join(",", row)).append("\n");
+        }
+        Files.writeString(Path.of(filePath), sb.toString());
     }
 
     public static void main(String[] args) throws IOException {
