@@ -52,9 +52,9 @@ public class FileWriting {
      * @throws IOException if writing fails
      */
     public static void writeLines(String filePath, List<String> lines) throws IOException {
-        // TODO: 3 - Use Files.write(Path.of(filePath), lines) to write all lines.
+        // DONE: 3 - Use Files.write(Path.of(filePath), lines) to write all lines.
         //  Each string in the list becomes one line in the file.
-
+        Files.write(Path.of(filePath), lines);
     }
 
     /**
