@@ -41,12 +41,17 @@ public class FileReading {
      * @throws IOException if the file cannot be read
      */
     public static void readWithBufferedReader(String filePath) throws IOException {
-        // TODO: 2 - Use try-with-resources to create a BufferedReader:
+        // DONE: 2 - Use try-with-resources to create a BufferedReader:
         //  try (BufferedReader reader = new BufferedReader(new FileReader(filePath))) {
         //      read lines in a loop using reader.readLine() until it returns null.
         //      Print each line.
         //  }
-
+        try (BufferedReader reader = new BufferedReader(new FileReader(filePath))) {
+            String line;
+            while ((line = reader.readLine()) != null) {
+                System.out.println(line);
+            }
+        }
     }
 
     /**
