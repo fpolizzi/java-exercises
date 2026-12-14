@@ -78,10 +78,15 @@ public class EnumExercises {
         }
 
         System.out.println("\n=== Iterate Over Enum Values ===");
-        // TODO: 6 - Use Season.values() to get an array of all Season constants.
+        // DONE: 6 - Use Season.values() to get an array of all Season constants.
         //  Loop through them and print each one with its description and ordinal.
         //  Example output: "0: SPRING - Flowers bloom"
         //  Also iterate over Priority.values() and print each with its level.
-
+        for (Season s : Season.values()) {
+            System.out.println(s.ordinal() + ": " + s + " - " + s.getDescription());
+        }
+        for (Priority p : Priority.values()) {
+            System.out.println(p + " (level " + p.getLevel() + ")");
+        }
     }
 }
