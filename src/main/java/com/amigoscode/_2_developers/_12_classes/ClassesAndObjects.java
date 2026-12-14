@@ -69,7 +69,7 @@ public class ClassesAndObjects {
     }
 
     public static void main(String[] args) {
-        // TODO: 6 - Create at least three Person objects:
+        // DONE: 6 - Create at least three Person objects:
         //  - One using the two-arg constructor (e.g., "Alice", 30)
         //  - One using the no-args constructor
         //  - One with the same name and age as the first
@@ -77,6 +77,14 @@ public class ClassesAndObjects {
         //  Test equals(): compare person1 with person3 (should be true),
         //  and person1 with person2 (should be false).
         //  Print the comparison results.
+        Person person1 = new Person("Alice", 30);
+        Person person2 = new Person();
+        Person person3 = new Person("Alice", 30);
+        System.out.println(person1);
+        System.out.println(person2);
+        System.out.println(person3);
+        System.out.println("person1.equals(person3): " + person1.equals(person3));
+        System.out.println("person1.equals(person2): " + person1.equals(person2));
 
 
         // TODO: 7 - Demonstrate constructor chaining with this():
