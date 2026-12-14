@@ -38,18 +38,30 @@ public class EnumExercises {
     //  Note: Enum constructors are always private (even without the keyword).
 
 
-    // TODO: 3 - Add a method getDescription() to the Season enum that
+    // DONE: 3 - Add a method getDescription() to the Season enum that
     //  returns the description field.
 
 
-    // TODO: 4 - Create an enum called Priority with three constants:
+    // DONE: 4 - Create an enum called Priority with three constants:
     //  LOW(1), MEDIUM(2), HIGH(3)
     //  Each constant has a numeric level.
     //  Add:
     //  - A private final int 'level' field
     //  - A constructor that takes an int level
     //  - A getter getLevel()
+    enum Priority {
+        LOW(1), MEDIUM(2), HIGH(3);
 
+        private final int level;
+
+        Priority(int level) {
+            this.level = level;
+        }
+
+        public int getLevel() {
+            return level;
+        }
+    }
 
     public static void main(String[] args) {
         System.out.println("=== Season Switch ===");
