@@ -19,7 +19,7 @@ public class ClassesAndObjects {
     //  and assigns them to the fields.
 
 
-    // TODO: 3 - Add a no-args constructor to Person that sets name to "Unknown"
+    // DONE: 3 - Add a no-args constructor to Person that sets name to "Unknown"
     //  and age to 0. Use constructor chaining — call the other constructor
     //  using this("Unknown", 0) instead of setting fields directly.
     //  (See TODO 7 for more on constructor chaining.)
@@ -43,6 +43,10 @@ public class ClassesAndObjects {
         public Person(String name, int age) {
             this.name = name;
             this.age = age;
+        }
+
+        public Person() {
+            this("Unknown", 0);
         }
     }
 
