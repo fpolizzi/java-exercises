@@ -13,13 +13,19 @@ public class EnumExercises {
     //  SPRING, SUMMER, AUTUMN, WINTER
     //  For now, just declare them without any fields or methods.
     enum Season {
-        SPRING,
-        SUMMER,
-        AUTUMN,
-        WINTER
+        SPRING("Flowers bloom"),
+        SUMMER("Sun shines"),
+        AUTUMN("Leaves fall"),
+        WINTER("Snow falls");
+
+        private final String description;
+
+        Season(String description) {
+            this.description = description;
+        }
     }
 
-    // TODO: 2 - Modify the Season enum to add:
+    // DONE: 2 - Modify the Season enum to add:
     //  - A private final String 'description' field
     //  - A constructor that takes a String description and assigns it
     //  - Update each constant to pass a description, e.g.:
