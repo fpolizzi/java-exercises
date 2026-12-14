@@ -65,11 +65,17 @@ public class EnumExercises {
 
     public static void main(String[] args) {
         System.out.println("=== Season Switch ===");
-        // TODO: 5 - Use a switch statement (or switch expression) with a Season value.
+        // DONE: 5 - Use a switch statement (or switch expression) with a Season value.
         //  For each season, print a message like "Spring: Flowers bloom"
         //  using the getDescription() method.
         //  Test with Season.SUMMER.
-
+        Season season = Season.SUMMER;
+        switch (season) {
+            case SPRING -> System.out.println("Spring: " + Season.SPRING.getDescription());
+            case SUMMER -> System.out.println("Summer: " + Season.SUMMER.getDescription());
+            case AUTUMN -> System.out.println("Autumn: " + Season.AUTUMN.getDescription());
+            case WINTER -> System.out.println("Winter: " + Season.WINTER.getDescription());
+        }
 
         System.out.println("\n=== Iterate Over Enum Values ===");
         // TODO: 6 - Use Season.values() to get an array of all Season constants.
