@@ -25,7 +25,7 @@ public class ClassesAndObjects {
     //  (See TODO 7 for more on constructor chaining.)
 
 
-    // TODO: 4 - Add a toString() method to Person that returns:
+    // DONE: 4 - Add a toString() method to Person that returns:
     //  "Person{name='<name>', age=<age>}"
     //  Annotate with @Override.
 
@@ -47,6 +47,11 @@ public class ClassesAndObjects {
 
         public Person() {
             this("Unknown", 0);
+        }
+
+        @Override
+        public String toString() {
+            return "Person{name='" + name + "', age=" + age + "}";
         }
     }
 
