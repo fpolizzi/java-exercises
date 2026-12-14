@@ -22,7 +22,7 @@ public class ClassesAndObjects {
     // DONE: 3 - Add a no-args constructor to Person that sets name to "Unknown"
     //  and age to 0. Use constructor chaining — call the other constructor
     //  using this("Unknown", 0) instead of setting fields directly.
-    //  (See TODO 7 for more on constructor chaining.)
+    //  (See DONE 7 for more on constructor chaining.)
 
 
     // DONE: 4 - Add a toString() method to Person that returns:
@@ -87,12 +87,12 @@ public class ClassesAndObjects {
         System.out.println("person1.equals(person2): " + person1.equals(person2));
 
 
-        // TODO: 7 - Demonstrate constructor chaining with this():
+        // DONE: 7 - Demonstrate constructor chaining with this():
         //  Add a comment explaining what constructor chaining is:
         //  When a constructor calls another constructor in the same class using this(...),
         //  it avoids duplicating initialization logic.
-        //  The no-args constructor you created in TODO 3 already demonstrates this.
+        //  The no-args constructor you created in DONE 3 already demonstrates this.
         //  Print: "No-args person: " + the no-args person to show the defaults.
-
+        System.out.println("No-args person: " + person2);
     }
 }
