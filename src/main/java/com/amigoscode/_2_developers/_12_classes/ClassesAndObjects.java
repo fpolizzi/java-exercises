@@ -15,7 +15,7 @@ public class ClassesAndObjects {
     //  - A private int field 'age'
 
 
-    // TODO: 2 - Add a constructor to Person that takes String name and int age,
+    // DONE: 2 - Add a constructor to Person that takes String name and int age,
     //  and assigns them to the fields.
 
 
@@ -39,6 +39,11 @@ public class ClassesAndObjects {
     static class Person {
         private String name;
         private int age;
+
+        public Person(String name, int age) {
+            this.name = name;
+            this.age = age;
+        }
     }
 
     public static void main(String[] args) {
