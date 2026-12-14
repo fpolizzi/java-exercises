@@ -23,6 +23,10 @@ public class EnumExercises {
         Season(String description) {
             this.description = description;
         }
+
+        public String getDescription() {
+            return description;
+        }
     }
 
     // DONE: 2 - Modify the Season enum to add:
