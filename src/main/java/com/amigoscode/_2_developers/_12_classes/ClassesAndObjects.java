@@ -30,7 +30,7 @@ public class ClassesAndObjects {
     //  Annotate with @Override.
 
 
-    // TODO: 5 - Add an equals() method to Person that:
+    // DONE: 5 - Add an equals() method to Person that:
     //  - Returns true if the other object is a Person with the same name and age
     //  - Handles null and different types correctly
     //  - Annotate with @Override
@@ -52,6 +52,19 @@ public class ClassesAndObjects {
         @Override
         public String toString() {
             return "Person{name='" + name + "', age=" + age + "}";
+        }
+
+        @Override
+        public boolean equals(Object o) {
+            if (this == o) return true;
+            if (!(o instanceof Person)) return false;
+            Person person = (Person) o;
+            return age == person.age && Objects.equals(name, person.name);
+        }
+
+        @Override
+        public int hashCode() {
+            return Objects.hash(name, age);
         }
     }
 
