@@ -9,10 +9,15 @@ package com.amigoscode._2_developers._12_classes;
  */
 public class EnumExercises {
 
-    // TODO: 1 - Create an enum called Season with four constants:
+    // DONE: 1 - Create an enum called Season with four constants:
     //  SPRING, SUMMER, AUTUMN, WINTER
     //  For now, just declare them without any fields or methods.
-
+    enum Season {
+        SPRING,
+        SUMMER,
+        AUTUMN,
+        WINTER
+    }
 
     // TODO: 2 - Modify the Season enum to add:
     //  - A private final String 'description' field
