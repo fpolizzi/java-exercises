@@ -10,7 +10,7 @@ import java.util.Objects;
  */
 public class ClassesAndObjects {
 
-    // TODO: 1 - Create a static inner class called Person with:
+    // DONE: 1 - Create a static inner class called Person with:
     //  - A private String field 'name'
     //  - A private int field 'age'
 
@@ -36,7 +36,10 @@ public class ClassesAndObjects {
     //  - Annotate with @Override
     //  Hint: use instanceof, then cast and compare fields.
     //  Also override hashCode() using Objects.hash(name, age).
-
+    static class Person {
+        private String name;
+        private int age;
+    }
 
     public static void main(String[] args) {
         // TODO: 6 - Create at least three Person objects:
