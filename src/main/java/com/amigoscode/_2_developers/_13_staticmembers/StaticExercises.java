@@ -32,11 +32,14 @@ public class StaticExercises {
         return counter;
     }
 
-    // TODO: 4 - Create a public static utility method: double celsiusToFahrenheit(double celsius)
+    // DONE: 4 - Create a public static utility method: double celsiusToFahrenheit(double celsius)
     //  Returns the temperature in Fahrenheit using the formula: (celsius * 9/5) + 32.
     //  Utility methods are a common use case for static methods — they don't need
     //  any instance state.
+    public static double celsiusToFahrenheit(double celsius) {
 
+        return (celsius * 9/5) + 32;
+    }
 
     // TODO: 5 - Create a public method (non-static): String getInfo()
     //  Returns "Instance: <instanceName>, Total instances: <counter>"
