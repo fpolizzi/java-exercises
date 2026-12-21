@@ -41,11 +41,14 @@ public class StaticExercises {
         return (celsius * 9/5) + 32;
     }
 
-    // TODO: 5 - Create a public method (non-static): String getInfo()
+    // DONE: 5 - Create a public method (non-static): String getInfo()
     //  Returns "Instance: <instanceName>, Total instances: <counter>"
     //  This demonstrates that instance methods can access BOTH instance and static fields.
     //  A static method could NOT access instanceName.
+    public String getInfo() {
 
+        return "Instance: " + instanceName + ", Total instances: " + counter;
+    }
 
     // TODO: 6 - Create a public static factory method: StaticExercises createDefault()
     //  Returns a new StaticExercises instance with the name "Default".
