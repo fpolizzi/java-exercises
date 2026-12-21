@@ -50,37 +50,40 @@ public class StaticExercises {
         return "Instance: " + instanceName + ", Total instances: " + counter;
     }
 
-    // TODO: 6 - Create a public static factory method: StaticExercises createDefault()
+    // DONE: 6 - Create a public static factory method: StaticExercises createDefault()
     //  Returns a new StaticExercises instance with the name "Default".
     //  Factory methods are static methods that create and return instances.
     //  They are an alternative to constructors and can have descriptive names.
+    public static StaticExercises createDefault() {
 
-
+        return new StaticExercises("Default");
+    }
+    
     public static void main(String[] args) {
-        // Uncomment the code below after completing all TODOs:
+         // Uncomment the code below after completing all TODOs:
 
-        // System.out.println("=== Static Counter ===");
-        // System.out.println("Count before creating instances: " + getCount());
+         System.out.println("=== Static Counter ===");
+         System.out.println("Count before creating instances: " + getCount());
 
-        // StaticExercises obj1 = new StaticExercises("First");
-        // StaticExercises obj2 = new StaticExercises("Second");
-        // StaticExercises obj3 = new StaticExercises("Third");
+         StaticExercises obj1 = new StaticExercises("First");
+         StaticExercises obj2 = new StaticExercises("Second");
+         StaticExercises obj3 = new StaticExercises("Third");
 
-        // System.out.println("Count after creating 3 instances: " + getCount());
+         System.out.println("Count after creating 3 instances: " + getCount());
 
-        // System.out.println("\n=== Static Utility Method ===");
-        // System.out.println("0°C = " + celsiusToFahrenheit(0) + "°F");
-        // System.out.println("100°C = " + celsiusToFahrenheit(100) + "°F");
-        // System.out.println("37°C = " + celsiusToFahrenheit(37) + "°F");
+         System.out.println("\n=== Static Utility Method ===");
+         System.out.println("0°C = " + celsiusToFahrenheit(0) + "°F");
+         System.out.println("100°C = " + celsiusToFahrenheit(100) + "°F");
+         System.out.println("37°C = " + celsiusToFahrenheit(37) + "°F");
 
-        // System.out.println("\n=== Static vs Instance ===");
-        // System.out.println(obj1.getInfo());
-        // System.out.println(obj2.getInfo());
-        // Note: getCount() is called on the class, getInfo() is called on an instance
-        // StaticExercises.getCount() works, but StaticExercises.getInfo() does NOT compile
+         System.out.println("\n=== Static vs Instance ===");
+         System.out.println(obj1.getInfo());
+         System.out.println(obj2.getInfo());
+         // Note: getCount() is called on the class, getInfo() is called on an instance
+         // StaticExercises.getCount() works, but StaticExercises.getInfo() does NOT compile
 
-        // System.out.println("\n=== Static Factory Method ===");
-        // StaticExercises defaultObj = StaticExercises.createDefault();
-        // System.out.println(defaultObj.getInfo());
+         System.out.println("\n=== Static Factory Method ===");
+         StaticExercises defaultObj = StaticExercises.createDefault();
+         System.out.println(defaultObj.getInfo());
     }
 }
