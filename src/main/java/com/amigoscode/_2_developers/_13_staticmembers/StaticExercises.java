@@ -24,11 +24,13 @@ public class StaticExercises {
         counter++;
     }
 
-
-    // TODO: 3 - Create a public static method: int getCount()
+    // DONE: 3 - Create a public static method: int getCount()
     //  Returns the current value of counter.
     //  Note: static methods can only access static fields, not instance fields.
+    public static int getCount() {
 
+        return counter;
+    }
 
     // TODO: 4 - Create a public static utility method: double celsiusToFahrenheit(double celsius)
     //  Returns the temperature in Fahrenheit using the formula: (celsius * 9/5) + 32.
