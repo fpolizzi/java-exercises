@@ -16,9 +16,13 @@ public class StaticExercises {
     // An instance field for comparison (already provided)
     private String instanceName;
 
-    // TODO: 2 - Create a constructor that takes a String name parameter.
+    // DONE: 2 - Create a constructor that takes a String name parameter.
     //  Assign the name to instanceName.
     //  Increment the static counter by 1 each time a new instance is created.
+    public StaticExercises(String instanceName) {
+        this.instanceName = instanceName;
+        counter++;
+    }
 
 
     // TODO: 3 - Create a public static method: int getCount()
