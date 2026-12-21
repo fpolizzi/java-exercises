@@ -9,8 +9,9 @@ package com.amigoscode._2_developers._13_staticmembers;
  */
 public class StaticExercises {
 
-    // TODO: 1 - Create a private static int field called 'counter' initialized to 0.
+    // DONE: 1 - Create a private static int field called 'counter' initialized to 0.
     //  This field is shared among ALL instances of StaticExercises.
+    private static int counter = 0;
 
     // An instance field for comparison (already provided)
     private String instanceName;
