@@ -14,7 +14,7 @@ Guided hands-on exercises for the Java learning path on
 | Branch | Description |
 |--------|-------------|
 | `main` | Solutions so far (chapters 1 and 2); later chapters still have TODOs |
-| `exercises` | All exercises unsolved, in the original folder layout without number prefixes |
+| `exercises` | All exercises unsolved, same folder layout as `main` |
 
 ## How to Use
 
