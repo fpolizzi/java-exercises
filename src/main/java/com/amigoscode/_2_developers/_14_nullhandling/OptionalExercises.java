@@ -46,11 +46,11 @@ public class OptionalExercises {
      * @return the contained value, or "EMPTY"
      */
     public static String checkAndGet(Optional<String> optional) {
-        // TODO: 3 - Use optional.isPresent() to check if a value exists.
+        // DONE: 3 - Use optional.isPresent() to check if a value exists.
         //  If present, return optional.get().
         //  If not present, return "EMPTY".
         //  Note: calling get() on an empty Optional throws NoSuchElementException!
-        return null;
+        return optional.isPresent() ? optional.get() : "EMPTY";
     }
 
     /**
