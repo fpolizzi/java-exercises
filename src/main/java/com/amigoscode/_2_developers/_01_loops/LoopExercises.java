@@ -1,4 +1,4 @@
-package com.amigoscode._2_developers._1_loops;
+package com.amigoscode._2_developers._01_loops;
 
 /**
  * Loop Exercises

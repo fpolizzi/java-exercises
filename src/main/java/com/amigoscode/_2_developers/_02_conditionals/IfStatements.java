@@ -1,4 +1,4 @@
-package com.amigoscode._2_developers._2_conditionals;
+package com.amigoscode._2_developers._02_conditionals;
 
 /**
  * If Statements and Conditional Exercises

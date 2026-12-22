@@ -1,4 +1,4 @@
-package com.amigoscode._2_developers._4_accessmodifiers;
+package com.amigoscode._2_developers._04_accessmodifiers;
 
 /**
  * Access Modifiers Demo

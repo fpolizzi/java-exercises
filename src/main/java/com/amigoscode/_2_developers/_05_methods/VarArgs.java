@@ -1,4 +1,4 @@
-package com.amigoscode._2_developers._5_methods;
+package com.amigoscode._2_developers._05_methods;
 
 /**
  * Variable Arguments (Varargs) Exercises

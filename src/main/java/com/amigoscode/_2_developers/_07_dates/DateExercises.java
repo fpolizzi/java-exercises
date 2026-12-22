@@ -1,4 +1,4 @@
-package com.amigoscode._2_developers._7_dates;
+package com.amigoscode._2_developers._07_dates;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;

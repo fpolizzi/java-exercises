@@ -1,4 +1,4 @@
-package com.amigoscode._2_developers._3_packages;
+package com.amigoscode._2_developers._03_packages;
 
 // DONE: 1 - Import java.util.List and java.util.ArrayList, then create a List<String>
 //  in the useListFromUtil() method below.
@@ -75,10 +75,10 @@ public class PackageDemo {
      */
     public static void useClassFromAnotherPackage() {
         // DONE: 5 - Import or use a fully qualified name for a class from another package
-        //  in this project (e.g., com.amigoscode._2_developers._2_conditionals.IfStatements).
+        //  in this project (e.g., com.amigoscode._2_developers._02_conditionals.IfStatements).
         //  Call one of its static methods and print the result.
-        //  Example: String result = com.amigoscode._2_developers._2_conditionals.IfStatements.evenOrOdd(4);
-        String result = com.amigoscode._2_developers._2_conditionals.IfStatements.evenOrOdd(4);
+        //  Example: String result = com.amigoscode._2_developers._02_conditionals.IfStatements.evenOrOdd(4);
+        String result = com.amigoscode._2_developers._02_conditionals.IfStatements.evenOrOdd(4);
         System.out.println("4 is " + result);
     }
 

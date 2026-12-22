@@ -1,4 +1,4 @@
-package com.amigoscode._2_developers._8_bigdecimal;
+package com.amigoscode._2_developers._08_bigdecimal;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;

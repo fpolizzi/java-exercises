@@ -1,4 +1,4 @@
-package com.amigoscode._2_developers._6_strings;
+package com.amigoscode._2_developers._06_strings;
 
 /**
  * StringBuilder Exercises

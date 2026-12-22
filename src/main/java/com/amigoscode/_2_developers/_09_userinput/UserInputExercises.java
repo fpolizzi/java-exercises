@@ -1,4 +1,4 @@
-package com.amigoscode._2_developers._9_userinput;
+package com.amigoscode._2_developers._09_userinput;
 
 import java.util.InputMismatchException;
 import java.util.Scanner;
