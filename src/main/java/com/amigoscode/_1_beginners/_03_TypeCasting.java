@@ -7,7 +7,7 @@ package com.amigoscode._1_beginners;
  * Widening (implicit): smaller type -> larger type (e.g., int -> double)
  * Narrowing (explicit): larger type -> smaller type (e.g., double -> int)
  */
-public class _3_TypeCasting {
+public class _03_TypeCasting {
 
     public static void main(String[] args) {
 
