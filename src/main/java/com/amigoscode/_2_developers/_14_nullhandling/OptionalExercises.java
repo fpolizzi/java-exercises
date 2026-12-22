@@ -75,11 +75,11 @@ public class OptionalExercises {
      * @throws NoSuchElementException if the Optional is empty
      */
     public static String getOrThrow(Optional<String> optional) {
-        // TODO: 5 - Use optional.orElseThrow() to return the value if present,
+        // DONE: 5 - Use optional.orElseThrow() to return the value if present,
         //  or throw NoSuchElementException if empty.
         //  You can also use orElseThrow(() -> new RuntimeException("No value!"))
         //  to throw a custom exception.
-        return null;
+        return optional.orElseThrow(() -> new RuntimeException("No value!");
     }
 
     /**
