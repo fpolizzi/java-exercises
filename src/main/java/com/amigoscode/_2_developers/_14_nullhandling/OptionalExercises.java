@@ -33,9 +33,9 @@ public class OptionalExercises {
      * @return an Optional that is empty if value is null, otherwise contains value
      */
     public static Optional<String> createNullableOptional(String value) {
-        // TODO: 2 - Use Optional.ofNullable(value) to safely create an Optional.
+        // DONE: 2 - Use Optional.ofNullable(value) to safely create an Optional.
         //  This returns Optional.empty() if value is null, or Optional.of(value) otherwise.
-        return null;
+        return Optional.ofNullable(value);
     }
 
     /**
