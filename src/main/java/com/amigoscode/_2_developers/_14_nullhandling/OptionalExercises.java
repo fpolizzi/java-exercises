@@ -20,9 +20,9 @@ public class OptionalExercises {
      * @return an Optional containing the value
      */
     public static Optional<String> createOptional(String value) {
-        // TODO: 1 - Use Optional.of(value) to create and return an Optional.
+        // DONE: 1 - Use Optional.of(value) to create and return an Optional.
         //  Note: Optional.of() will throw NullPointerException if value is null.
-        return null;
+        return Optional.of(value);
     }
 
     /**
