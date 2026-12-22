@@ -61,10 +61,10 @@ public class OptionalExercises {
      * @return the contained value or the default
      */
     public static String getOrDefault(Optional<String> optional, String defaultValue) {
-        // TODO: 4 - Use optional.orElse(defaultValue) to return the value if present,
+        // DONE: 4 - Use optional.orElse(defaultValue) to return the value if present,
         //  or defaultValue if the Optional is empty.
         //  This is cleaner than using isPresent() + get().
-        return null;
+        return optional.orElse(defaultValue);
     }
 
     /**
