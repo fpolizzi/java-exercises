@@ -6,7 +6,7 @@ package com.amigoscode._1_beginners;
  * Learn how to define and call methods in Java.
  * Methods allow you to organize code into reusable blocks, each performing a specific task.
  */
-public class _7_MethodExercises {
+public class _07_MethodExercises {
 
     // DONE: 1 - Create a method called greet that takes a String parameter 'name'
     // and prints "Hello, {name}!"

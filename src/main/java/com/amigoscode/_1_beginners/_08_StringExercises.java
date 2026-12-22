@@ -7,7 +7,7 @@ package com.amigoscode._1_beginners;
  * Strings are objects that represent sequences of characters and come with
  * many useful built-in methods.
  */
-public class _8_StringExercises {
+public class _08_StringExercises {
 
     public static void main(String[] args) {
 

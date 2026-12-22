@@ -6,7 +6,7 @@ package com.amigoscode._1_beginners;
  * Learn how to use arithmetic, comparison, logical, and other operators in Java.
  * Operators allow you to perform operations on variables and values.
  */
-public class _2_Operators {
+public class _02_Operators {
 
     public static void main(String[] args) {
 
