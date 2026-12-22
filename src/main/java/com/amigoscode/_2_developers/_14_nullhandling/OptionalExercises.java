@@ -79,7 +79,7 @@ public class OptionalExercises {
         //  or throw NoSuchElementException if empty.
         //  You can also use orElseThrow(() -> new RuntimeException("No value!"))
         //  to throw a custom exception.
-        return optional.orElseThrow(() -> new RuntimeException("No value!");
+        return optional.orElseThrow(() -> new RuntimeException("No value!"));
     }
 
     /**
@@ -104,11 +104,11 @@ public class OptionalExercises {
      * @return an Optional containing the domain (part after @), or empty
      */
     public static Optional<String> extractDomain(Optional<String> emailOptional) {
-        // TODO: 7 - Use flatMap() to chain with the getDomain() helper method below.
+        // DONE: 7 - Use flatMap() to chain with the getDomain() helper method below.
         //  flatMap() is like map(), but used when the transformation function itself
         //  returns an Optional. It "flattens" Optional<Optional<String>> to Optional<String>.
         //  Call: emailOptional.flatMap(OptionalExercises::getDomain)
-        return null;
+        return emailOptional.flatMap(OptionalExercises::getDomain);
     }
 
     /**
