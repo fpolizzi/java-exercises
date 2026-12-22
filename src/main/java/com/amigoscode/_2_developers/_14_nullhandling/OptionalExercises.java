@@ -90,10 +90,10 @@ public class OptionalExercises {
      * @return an Optional containing the uppercase string, or empty Optional
      */
     public static Optional<String> transformValue(Optional<String> optional) {
-        // TODO: 6 - Use optional.map(String::toUpperCase) to transform the value.
+        // DONE: 6 - Use optional.map(String::toUpperCase) to transform the value.
         //  map() applies the function if a value is present, and returns a new Optional.
         //  If the original Optional is empty, map() returns an empty Optional.
-        return null;
+        return optional.map(String::toUpperCase);
     }
 
     /**
